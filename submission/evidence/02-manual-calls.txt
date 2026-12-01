@@ -1,0 +1,26 @@
+=== BASE_URL ===
+http://16.178.203.73:8080
+=== GET /healthz ===
+HTTP/1.1 200 OK
+date: Tue, 01 Dec 2026 07:40:56 GMT
+server: uvicorn
+content-length: 15
+content-type: application/json
+
+{"status":"ok"}
+=== GET /version ===
+HTTP/1.1 200 OK
+date: Tue, 01 Dec 2026 07:40:57 GMT
+server: uvicorn
+content-length: 68
+content-type: application/json
+
+{"version":"v1","provider":"gemini","model":"gemini-3.1-flash-lite"}
+=== POST /chat ===
+HTTP/1.1 200 OK
+date: Tue, 01 Dec 2026 07:40:57 GMT
+server: uvicorn
+content-length: 1203
+content-type: application/json
+
+{"reply":"**AWS Fargate** là một công cụ tính toán không máy chủ (serverless) dành cho các container. Với Fargate, bạn không cần phải quản lý, cung cấp hay cấu hình các máy chủ EC2. Bạn chỉ cần định nghĩa yêu cầu về CPU và RAM cho ứng dụng, còn AWS sẽ tự động vận hành và mở rộng hạ tầng bên dưới cho bạn.\n\n**Vì sao dùng Fargate trong lab này?**\n\n1. **Đơn giản hóa hạ tầng:** Bạn không cần lo lắng về việc vá lỗi, bảo mật hay quản lý hệ điều hành của các máy chủ ảo (EC2).\n2. **Tập trung vào ứng dụng:** Lab tập trung vào việc triển khai và chạy container (thông qua ECS), nên việc sử dụng Fargate giúp loại bỏ sự phức tạp của việc quản lý cụm máy chủ (cluster).\n3. **Phù hợp với kiến trúc Cloud-native:** Nó cho phép tích hợp mượt mà với các dịch vụ khác của AWS như ECR (lưu trữ image) và CloudWatch (lưu trữ log) như bạn đã thực hiện trong các bước lab.","version":"v1","model":"gemini-3.1-flash-lite","provider":"gemini","request_id":"d98cce9dcfbb4df58db73ecfaba6d7ef"}
