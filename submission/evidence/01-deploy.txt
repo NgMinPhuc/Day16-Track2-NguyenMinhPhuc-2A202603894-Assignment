@@ -1,0 +1,83 @@
+{
+    "StackId": "arn:aws:cloudformation:ap-southeast-2:XXXXXXXX1262:stack/day16-phuc-2a202603894/0c163410-ed59-11f1-8fb8-06ffd1e48531",
+    "OperationId": "0c171e70-ed59-11f1-8fb8-06ffd1e48531"
+}
+Login Succeeded
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 463B 0.1s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for ghcr.io/astral-sh/uv:0.13.1
+#2 ...
+
+#3 [internal] load metadata for docker.io/library/python:3.12-slim
+#3 DONE 0.2s
+
+#2 [internal] load metadata for ghcr.io/astral-sh/uv:0.13.1
+#2 DONE 0.2s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 98B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 148B 0.0s done
+#5 DONE 0.0s
+
+#6 [uv 1/1] FROM ghcr.io/astral-sh/uv:0.13.1@sha256:4a1f3666816dafadd20ceb71eac9a7d56d7ef30279f7d64048519ab901ada336
+#6 resolve ghcr.io/astral-sh/uv:0.13.1@sha256:4a1f3666816dafadd20ceb71eac9a7d56d7ef30279f7d64048519ab901ada336 0.1s done
+#6 DONE 0.1s
+
+#7 [build 1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#7 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.1s done
+#7 DONE 0.1s
+
+#8 [stage-2 2/4] WORKDIR /app
+#8 CACHED
+
+#9 [build 2/5] COPY --from=uv /uv /usr/local/bin/uv
+#9 CACHED
+
+#10 [build 5/5] RUN uv sync --locked --no-dev
+#10 CACHED
+
+#11 [stage-2 3/4] COPY --from=build /app/.venv /app/.venv
+#11 CACHED
+
+#12 [build 3/5] WORKDIR /app
+#12 CACHED
+
+#13 [build 4/5] COPY pyproject.toml uv.lock ./
+#13 CACHED
+
+#14 [stage-2 4/4] COPY main.py llm.py read_key.py ./
+#14 CACHED
+
+#15 exporting to image
+#15 exporting layers 0.0s done
+#15 exporting manifest sha256:bf9690b37ecde06fff8eb0b875c8c57db35002f671cf272c7e4d0c0c631d2d73 done
+#15 exporting config sha256:e661f814cb27cc60d6dff5515cf5e6e26d97048c5fc4b10050710fde8ce90a23 done
+#15 naming to XXXXXXXX1262.dkr.ecr.ap-southeast-2.amazonaws.com/day16-phuc-2a202603894:v1 done
+#15 DONE 0.1s
+
+#15 exporting to image
+#15 pushing layers
+#15 ...
+
+#16 [auth] sharing credentials for XXXXXXXX1262.dkr.ecr.ap-southeast-2.amazonaws.com
+#16 DONE 0.0s
+
+#15 exporting to image
+#15 pushing layers 11.6s done
+#15 pushing manifest for XXXXXXXX1262.dkr.ecr.ap-southeast-2.amazonaws.com/day16-phuc-2a202603894:v1@sha256:bf9690b37ecde06fff8eb0b875c8c57db35002f671cf272c7e4d0c0c631d2d73
+#15 pushing manifest for XXXXXXXX1262.dkr.ecr.ap-southeast-2.amazonaws.com/day16-phuc-2a202603894:v1@sha256:bf9690b37ecde06fff8eb0b875c8c57db35002f671cf272c7e4d0c0c631d2d73 0.7s done
+#15 DONE 12.5s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/j6z85v2p9wqrck9sckrqwv190
+
+Waiting for changeset to be created..
+Waiting for stack create/update to complete
+Successfully created/updated stack - day16-phuc-2a202603894
+Deployed v1 (sha256:bf9690b37ecde06fff8eb0b875c8c57db35002f671cf272c7e4d0c0c631d2d73). Run aws/lab.sh endpoint to get the task URL.

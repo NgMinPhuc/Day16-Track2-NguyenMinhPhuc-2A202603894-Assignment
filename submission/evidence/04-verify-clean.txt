@@ -1,0 +1,54 @@
+=== 1. cloudformation describe-stacks ===
+
+aws: [ERROR]: An error occurred (ValidationError) when calling the DescribeStacks operation: Stack with id day16-phuc-2a202603894 does not exist
+
+=== 2. ecs describe-clusters ===
+{
+    "clusters": [
+        {
+            "clusterArn": "arn:aws:ecs:ap-southeast-2:XXXXXXXX1262:cluster/day16-phuc-2a202603894",
+            "clusterName": "day16-phuc-2a202603894",
+            "status": "INACTIVE",
+            "registeredContainerInstancesCount": 0,
+            "runningTasksCount": 0,
+            "pendingTasksCount": 0,
+            "activeServicesCount": 0,
+            "statistics": [],
+            "tags": [],
+            "settings": [],
+            "capacityProviders": [],
+            "defaultCapacityProviderStrategy": []
+        }
+    ],
+    "failures": []
+}
+
+=== 3. ecr describe-repositories ===
+
+aws: [ERROR]: An error occurred (RepositoryNotFoundException) when calling the DescribeRepositories operation: The repository with name 'day16-phuc-2a202603894' does not exist in the registry with id 'XXXXXXXX1262'
+
+=== 4. logs describe-log-groups ===
+{
+    "logGroups": []
+}
+
+=== 5. secretsmanager describe-secret ===
+{
+    "ARN": "arn:aws:secretsmanager:ap-southeast-2:XXXXXXXX1262:secret:day16/day16-phuc-2a202603894/llm-api-key/gemini-2vHbBk",
+    "Name": "day16/day16-phuc-2a202603894/llm-api-key/gemini",
+    "LastChangedDate": "2026-12-01T14:47:43.428000+07:00",
+    "LastAccessedDate": "2026-12-01T07:00:00+07:00",
+    "DeletedDate": "2026-12-01T14:47:43.423000+07:00",
+    "Tags": [
+        {
+            "Key": "course",
+            "Value": "day16"
+        }
+    ],
+    "VersionIdsToStages": {
+        "7b851a01-6cdd-4258-97b6-c3aaad5eca53": [
+            "AWSCURRENT"
+        ]
+    },
+    "CreatedDate": "2026-12-01T14:29:58.150000+07:00"
+}

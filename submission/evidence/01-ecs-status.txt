@@ -1,0 +1,35 @@
+=== aws ecs list-clusters ===
+{
+    "clusterArns": [
+        "arn:aws:ecs:ap-southeast-2:XXXXXXXX1262:cluster/day16-phuc-2a202603894"
+    ]
+}
+=== aws ecs describe-services ===
+{
+    "serviceName": "chatbot",
+    "status": "ACTIVE",
+    "desiredCount": 1,
+    "runningCount": 1,
+    "pendingCount": 0,
+    "taskDefinition": "arn:aws:ecs:ap-southeast-2:XXXXXXXX1262:task-definition/day16-phuc-2a202603894:1",
+    "launchType": "FARGATE"
+}
+=== aws ecs list-tasks ===
+TASK_ARN=arn:aws:ecs:ap-southeast-2:XXXXXXXX1262:task/day16-phuc-2a202603894/fb1f133fb4b94b16b5d9bd478009011a
+=== aws ecs describe-tasks ===
+{
+    "taskArn": "arn:aws:ecs:ap-southeast-2:XXXXXXXX1262:task/day16-phuc-2a202603894/fb1f133fb4b94b16b5d9bd478009011a",
+    "lastStatus": "RUNNING",
+    "desiredStatus": "RUNNING",
+    "healthStatus": "HEALTHY",
+    "taskDefinitionArn": "arn:aws:ecs:ap-southeast-2:XXXXXXXX1262:task-definition/day16-phuc-2a202603894:1",
+    "containers": [
+        {
+            "name": "chatbot",
+            "lastStatus": "RUNNING",
+            "healthStatus": "HEALTHY",
+            "image": "XXXXXXXX1262.dkr.ecr.ap-southeast-2.amazonaws.com/day16-phuc-2a202603894@sha256:bf9690b37ecde06fff8eb0b875c8c57db35002f671cf272c7e4d0c0c631d2d73",
+            "imageDigest": "sha256:bf9690b37ecde06fff8eb0b875c8c57db35002f671cf272c7e4d0c0c631d2d73"
+        }
+    ]
+}
